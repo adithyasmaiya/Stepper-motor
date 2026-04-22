@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #ffffff; /* white background */
+  font-family: Arial, sans-serif;
+}
+
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #000; /* dark text for visibility */
+}
+
+/* Buttons + inputs */
+button, select, input {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Button styling */
+button {
+  background: #f2f2f2;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #e0e0e0;
+}
+
+/* Dropdown + slider */
+select, input {
+  background: #ffffff;
+  color: #000;
+}
