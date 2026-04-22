@@ -1,24 +1,38 @@
 body {
   margin: 0;
   overflow: hidden;
-  background: #ffffff; /* white background */
+  background: #ffffff;
   font-family: Arial, sans-serif;
 }
 
+/* 🔥 TITLE */
+#title {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+/* UI PANEL */
 #ui {
   position: absolute;
-  top: 20px;
+  top: 70px; /* pushed down so it doesn’t overlap title */
   left: 20px;
-  color: #000; /* dark text for visibility */
+  color: #000;
 }
 
 /* Buttons + inputs */
 button, select, input {
-  margin: 5px;
-  padding: 8px;
+  margin: 6px;
+  padding: 8px 10px;
   border-radius: 6px;
   border: 1px solid #ccc;
   font-size: 14px;
+  outline: none;
 }
 
 /* Button styling */
@@ -31,10 +45,17 @@ button {
 
 button:hover {
   background: #e0e0e0;
+  transform: translateY(-1px);
 }
 
 /* Dropdown + slider */
 select, input {
   background: #ffffff;
   color: #000;
+}
+
+/* Optional: make slider nicer */
+input[type="range"] {
+  width: 150px;
+  cursor: pointer;
 }
